@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- background -->
+  <rect width="1080" height="1080" fill="#2B1F4A"/>
+  <circle cx="540" cy="540" r="430" fill="#3A2A63"/>
+
+  <!-- soft shadow under ghost -->
+  <ellipse cx="540" cy="860" rx="190" ry="26" fill="#1C1433" opacity="0.7"/>
+
+  <!-- ghost body: rounded head, wavy hem that trails into a vapor wisp on the right -->
+  <path d="M330 560
+           C330 410 425 300 540 300
+           C655 300 750 410 750 560
+           L750 760
+           C750 790 725 800 705 780
+           C685 760 665 760 648 785
+           C630 810 600 810 585 785
+           C568 760 548 760 532 785
+           C515 812 485 812 468 785
+           C452 760 432 760 414 782
+           C395 805 360 800 345 775
+           C335 760 330 745 330 725 Z"
+        fill="#F7F4FF"/>
+
+  <!-- vapor wisp curling off the ghost's side -->
+  <path d="M752 640 C820 630 850 590 830 548 C815 515 772 525 780 556 C786 580 818 574 816 556"
+        fill="none" stroke="#F7F4FF" stroke-width="22" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="862" cy="500" r="16" fill="#F7F4FF" opacity="0.6"/>
+  <circle cx="890" cy="458" r="10" fill="#F7F4FF" opacity="0.4"/>
+
+  <!-- eyes: relaxed, slightly smug (half-lidded) -->
+  <ellipse cx="470" cy="530" rx="34" ry="40" fill="#2B1F4A"/>
+  <ellipse cx="610" cy="530" rx="34" ry="40" fill="#2B1F4A"/>
+  <rect x="430" y="484" width="80" height="30" fill="#F7F4FF"/>
+  <rect x="570" y="484" width="80" height="30" fill="#F7F4FF"/>
+  <path d="M434 514 L506 514" stroke="#2B1F4A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M574 514 L646 514" stroke="#2B1F4A" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- small grin -->
+  <path d="M505 612 C525 636 560 636 580 612" fill="none" stroke="#2B1F4A" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- cheeks -->
+  <ellipse cx="430" cy="600" rx="26" ry="14" fill="#7BE0B8" opacity="0.55"/>
+  <ellipse cx="650" cy="600" rx="26" ry="14" fill="#7BE0B8" opacity="0.55"/>
+
+  <!-- waving hand -->
+  <path d="M330 600 C285 585 262 548 272 515 C280 492 306 494 312 516 C318 540 326 560 340 572 Z" fill="#F7F4FF"/>
+</svg>

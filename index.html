@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghosted: Quit Vaping</title>
+<meta name="description" content="Ghost your vape. Ghosted is a quit-vaping app coming soon to iPhone. Join the waitlist.">
+<link rel="icon" type="image/svg+xml" href="ghosted-profile.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Ghosted: Quit Vaping">
+<meta property="og:description" content="Ghost your vape. Coming soon to iPhone. Join the waitlist.">
+<meta property="og:image" content="https://ghostedquit.com/og-square.png">
+<meta property="og:url" content="https://ghostedquit.com/">
+<meta name="theme-color" content="#2B1F4A">
+<style>
+  :root { --bg:#2B1F4A; --bg2:#3A2A63; --ink:#F7F4FF; --muted:#C9C0E6; --mint:#7BE0B8; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink);
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+         display:flex; flex-direction:column; align-items:center; }
+  main { width:100%; max-width:560px; padding:56px 24px 32px; text-align:center; flex:1; }
+  .ghost { width:180px; height:180px; border-radius:50%; display:block; margin:0 auto 28px; }
+  h1 { font-size:clamp(40px, 9vw, 60px); line-height:1.02; margin:0 0 16px; letter-spacing:-1.5px; font-weight:800; }
+  .lead { font-size:18px; line-height:1.55; color:var(--muted); margin:0 auto 32px; max-width:460px; }
+  form { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
+  label.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  input[type=email] { flex:1 1 240px; min-width:0; height:54px; border-radius:14px; border:2px solid #54437F;
+         background:#1F1638; color:var(--ink); font-size:17px; padding:0 16px; }
+  input[type=email]::placeholder { color:#9A8FBD; }
+  input[type=email]:focus { outline:none; border-color:var(--mint); }
+  button { height:54px; border:0; border-radius:14px; padding:0 22px; background:var(--mint); color:#1B1430;
+         font-size:17px; font-weight:700; cursor:pointer; flex:0 0 auto; }
+  button:disabled { opacity:.6; cursor:default; }
+  .note { font-size:13px; color:#9A8FBD; margin:12px 0 0; min-height:20px; }
+  .note.ok { color:var(--mint); font-size:16px; font-weight:600; }
+  .note.err { color:#FFB4A8; }
+  .features { list-style:none; padding:0; margin:44px 0 0; display:grid; gap:12px; text-align:left; }
+  .features li { background:var(--bg2); border-radius:16px; padding:16px 18px; display:flex; gap:14px; align-items:flex-start; }
+  .features svg { flex:0 0 24px; margin-top:2px; }
+  .features b { display:block; font-size:16px; margin-bottom:2px; }
+  .features span { color:var(--muted); font-size:14px; line-height:1.45; }
+  .social { display:flex; gap:12px; justify-content:center; margin:40px 0 0; }
+  .social a { width:48px; height:48px; border-radius:50%; background:var(--bg2); display:flex; align-items:center; justify-content:center; }
+  .social a:hover { background:#4A3880; }
+  footer { width:100%; max-width:560px; padding:24px; text-align:center; font-size:12px; color:#9A8FBD; line-height:1.6; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img class="ghost" src="ghosted-profile.svg" alt="Ghosted's ghost mascot waving">
+  <h1>Ghost your vape.</h1>
+  <p class="lead">Ghosted is a quit-vaping app that starts with a funeral for your vape. Then its ghost tries to haunt you, and you blow it away. Coming soon to iPhone.</p>
+
+  <form id="waitlist" novalidate>
+    <label class="sr" for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+    <button type="submit" id="submit">Join the waitlist</button>
+  </form>
+  <p class="note" id="note" role="status">We'll only email you when Ghosted launches.</p>
+
+  <ul class="features">
+    <li>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7BE0B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20V10a6 6 0 0 1 12 0v10M4 20h16M12 9v6M9.5 11.5h5"/></svg>
+      <div><b>Hold a funeral for your vape</b><span>Snap a photo and get a roast-style eulogy you can share. Day one, done.</span></div>
+    </li>
+    <li>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7BE0B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h11a3 3 0 1 0-3-3M3 16h15a3 3 0 1 1-3 3M3 8h6"/></svg>
+      <div><b>Blow cravings away</b><span>When the ghost shows up, breathe out slowly into your phone and watch it drift off.</span></div>
+    </li>
+    <li>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7BE0B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      <div><b>Watch it fade</b><span>Your streak and money saved count up on their own. No logging, no spreadsheets.</span></div>
+    </li>
+  </ul>
+
+  <div class="social">
+    <a href="https://www.tiktok.com/@ghostedquit" aria-label="Ghosted on TikTok"><svg width="22" height="22" viewBox="0 0 24 24" fill="#F7F4FF" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.7 4 3.9v3.2c-1.5.1-2.8-.4-4-1.2v6.3c0 3.7-2.6 6.3-6.2 6.3A6 6 0 0 1 4.3 15.4c0-3.6 3-6.3 6.8-5.9v3.3c-1.9-.4-3.5.8-3.5 2.6 0 1.6 1.2 2.8 2.8 2.8 1.7 0 2.9-1.2 2.9-3.3V3z"/></svg></a>
+    <a href="https://www.instagram.com/ghostedquit" aria-label="Ghosted on Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F7F4FF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F7F4FF" stroke="none"/></svg></a>
+    <a href="https://www.youtube.com/@GhostedQuit" aria-label="Ghosted on YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="#F7F4FF" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+  </div>
+</main>
+
+<footer>
+  Ghosted is a self-help tool, not medical treatment. If you need support quitting, talk to a doctor or pharmacist.<br>
+  © 2026 Ghosted · <a href="mailto:hello@ghostedquit.com">hello@ghostedquit.com</a>
+</footer>
+
+<script>
+  // ---- Fill these in from your Google Form (see setup steps) ----
+  const FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSf1RMf77ue-8g8GhKzP32wIMA2OKmndMHKxO_XZKSW70TdUjQ/formResponse";   // e.g. https://docs.google.com/forms/d/e/XXXX/formResponse
+  const EMAIL_FIELD = "entry.519055138";          // e.g. entry.123456789
+  // ----------------------------------------------------------------
+
+  const form = document.getElementById('waitlist');
+  const note = document.getElementById('note');
+  const btn = document.getElementById('submit');
+  const input = document.getElementById('email');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = input.value.trim();
+    note.className = 'note';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      note.textContent = 'Please enter a valid email address.';
+      note.classList.add('err');
+      input.focus();
+      return;
+    }
+    if (FORM_ACTION.startsWith('PASTE')) {
+      note.textContent = 'Signups aren’t connected yet.';
+      note.classList.add('err');
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Joining…';
+    try {
+      const body = new FormData();
+      body.append(EMAIL_FIELD, email);
+      await fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body });
+      form.style.display = 'none';
+      note.textContent = 'You’re on the list. We’ll email you at launch.';
+      note.classList.add('ok');
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = 'Join the waitlist';
+      note.textContent = 'Something went wrong. Please try again.';
+      note.classList.add('err');
+    }
+  });
+</script>
+</body>
+</html>
