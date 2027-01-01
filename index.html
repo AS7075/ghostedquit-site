@@ -52,15 +52,21 @@
             <path class="body" d="M430 484h80v30h-80zM570 484h80v30h-80z"/>
             <path d="M434 514h72M574 514h72" stroke="#2B1F4A" stroke-width="8" stroke-linecap="round"/>
           </g>
-          <path d="M505 612C525 636 560 636 580 612" fill="none" stroke="#2B1F4A" stroke-width="12" stroke-linecap="round"/>
+          <path class="smile" d="M505 612C525 636 560 636 580 612" fill="none" stroke="#2B1F4A" stroke-width="12" stroke-linecap="round"/>
           <g fill="#E86A8A" opacity=".45"><ellipse cx="430" cy="600" rx="26" ry="14"/><ellipse cx="650" cy="600" rx="26" ry="14"/></g>
           <g class="arm">
             <path class="body" d="M330 600C285 585 262 548 272 515C280 492 306 494 312 516C318 540 326 560 340 572Z"/>
             <g class="prop phone" transform="rotate(-12 251 471)"><rect x="214" y="412" width="74" height="118" rx="14" fill="#1C1433"/><rect x="224" y="426" width="54" height="86" rx="6" fill="#DDEBFF"/><path d="M237 445h24M237 463h16" stroke="#2B1F4A" stroke-opacity=".5" stroke-width="10" stroke-linecap="round"/></g>
+            <g class="prop drink" transform="rotate(-12 251 471)"><path d="M262 440L292 360L318 352" stroke="#FF6FA3" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M200 410H304L290 536H214Z" fill="#F7F4FF"/><path d="M206 436H298L287 526H217Z" fill="#FF8FBB"/><circle cx="204" cy="410" r="30" fill="#F4C84A"/><circle cx="204" cy="410" r="20" fill="#FFF3C4"/></g>
           </g>
           <g class="prop shades"><path d="M424 496h92C516 548 496 562 470 562C444 562 424 548 424 496ZM564 496h92C656 548 636 562 610 562C584 562 564 548 564 496Z" fill="#2B1F4A"/><path d="M442 514l20-9M582 514l20-9" stroke="#fff" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/><path d="M514 506C530 494 550 494 566 506M426 502L390 492M654 502L690 492" fill="none" stroke="#2B1F4A" stroke-width="9" stroke-linecap="round"/></g>
           <ellipse class="prop halo" cx="545" cy="245" rx="118" ry="28" fill="none" stroke="#F4C84A" stroke-width="20"/>
           <g class="prop hat"><path d="M470 318L612 300L566 150Z" fill="#B8A4FF"/><path d="M500 314L590 302L578 262Z" fill="#9C84F0" opacity=".6"/><g fill="#F4C84A"><circle cx="566" cy="146" r="22"/><circle cx="530" cy="285" r="8"/><circle cx="550" cy="205" r="7"/></g><circle cx="574" cy="240" r="8" fill="#FF9AAE"/></g>
+          <g class="prop hearts"><path d="M512 520C528 508 552 508 568 520" stroke="#2B1F4A" stroke-width="9" fill="none"/><path d="M470 578C395 531 412 481 444 484C460 485 470 498 470 506C470 498 480 485 496 484C528 481 545 531 470 578Z" fill="#5E9E3A" stroke="#2B1F4A" stroke-width="7"/><path d="M440 514L454 502" stroke="#fff" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/><path d="M610 578C535 531 552 481 584 484C600 485 610 498 610 506C610 498 620 485 636 484C668 481 685 531 610 578Z" fill="#5E9E3A" stroke="#2B1F4A" stroke-width="7"/><path d="M580 514L594 502" stroke="#fff" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/></g>
+          <g class="prop muffs"><path d="M352 440C370 232 710 232 728 440" fill="none" stroke="#6FA8DC" stroke-width="22"/><g fill="#CFE6FF"><ellipse cx="350" cy="455" rx="38" ry="50"/><ellipse cx="730" cy="455" rx="38" ry="50"/></g></g>
+          <g class="prop cloud"><path d="M455 250C405 250 405 190 452 188C456 138 530 128 552 166C590 144 640 166 634 206C674 212 668 250 634 250Z" fill="#8D86AD"/><path d="M556 236L522 284H548L532 326L584 268H556L574 236Z" fill="#F4C84A"/></g>
+          <path class="prop stache" d="M541 588C520 566 478 572 462 600C490 596 500 618 541 604C582 618 592 596 620 600C604 572 562 566 541 588Z" fill="#2B1F4A"/>
+          <g class="prop sun"><ellipse cx="540" cy="352" rx="238" ry="44" fill="#E8B960"/><path d="M420 345C420 210 660 210 660 345C620 364 460 364 420 345Z" fill="#F4CD7C"/><path d="M420 318C470 340 610 340 660 318V346C610 366 470 366 420 346Z" fill="#E8607F"/></g>
         </g>
         <path d="M268 1056V880C268 740 390 664 556 664C722 664 828 740 828 880V1056Z" fill="#B8A4E0"/>
         <path d="M248 1056V880C248 740 370 664 530 664C690 664 804 740 804 880V1056Z" fill="#DCD0F2"/>
@@ -71,13 +77,19 @@
           <text class="hand" id="stone-line" x="526" y="966" font-size="50">No more texts at 2 am.</text>
         </g>
       </svg>
+      <p class="roast" id="roast" aria-live="polite">“Blue Razz Ice was cold, clingy, and known to text at 2 am.”</p>
       <div class="flavors" role="group" aria-label="Pick the flavor to bury">
         <button type="button" data-flavor="razz" aria-pressed="true">Blue Razz Ice</button>
         <button type="button" data-flavor="mango" aria-pressed="false">Mango</button>
         <button type="button" data-flavor="mint" aria-pressed="false">Mint</button>
         <button type="button" data-flavor="melon" aria-pressed="false">Watermelon</button>
+        <button type="button" data-flavor="kiwi" aria-pressed="false">Strawberry Kiwi</button>
+        <button type="button" data-flavor="peach" aria-pressed="false">Peach Ice</button>
+        <button type="button" data-flavor="apple" aria-pressed="false">Sour Apple</button>
+        <button type="button" data-flavor="lemonade" aria-pressed="false">Pink Lemonade</button>
+        <button type="button" data-flavor="berry" aria-pressed="false">Mixed Berry</button>
+        <button type="button" data-flavor="pineapple" aria-pressed="false">Pineapple Coconut</button>
       </div>
-      <p class="roast" id="roast" aria-live="polite">“Blue Razz Ice was cold, clingy, and known to text at 2 am.”</p>
     </div>
   </div>
 </section>
@@ -271,6 +283,12 @@
     mango: ['#FFC46B', 'Mango', 'Too cool to stay.', 'Mango acted sweet. Mango was not sweet.'],
     mint: ['#A6F0D2', 'Mint', 'It was not a dentist.', 'Mint insisted, to the very end, that it was ‘basically healthy’.'],
     melon: ['#FF9AAE', 'Watermelon', 'Summer’s over.', 'Watermelon smelled like summer and tasted like regret.'],
+    kiwi: ['#FF8A7A', 'Strawberry Kiwi', 'It was complicated.', 'Strawberry Kiwi was offered one flavor and could not commit.'],
+    peach: ['#FFB899', 'Peach Ice', 'Left out in the cold.', 'Peach Ice had a warm smile and a cold shoulder.'],
+    apple: ['#BDE86E', 'Sour Apple', 'In a mood, forever.', 'Sour Apple had been in a mood since the day you met.'],
+    lemonade: ['#FFC4DF', 'Pink Lemonade', 'Never met a lemon.', 'Pink Lemonade never met a lemon. We asked the lemons.'],
+    berry: ['#B9A0F5', 'Mixed Berry', 'Mixed reviews.', 'Mixed Berry would not say which berries.'],
+    pineapple: ['#FFF0B0', 'Pineapple Coconut', 'Vacation’s over.', 'Pineapple Coconut said it was on vacation. It never left.'],
   };
   const hero = document.getElementById('hero');
   const picks = document.querySelectorAll('[data-flavor]');
@@ -279,7 +297,9 @@
       const [color, name, line, roast] = flavors[pick.dataset.flavor];
       hero.style.setProperty('--flavor', color);
       hero.dataset.ghost = pick.dataset.flavor;
-      document.getElementById('stone-name').textContent = name;
+      const stone = document.getElementById('stone-name');
+      stone.textContent = name;
+      stone.setAttribute('font-size', name.length > 14 ? 43 : 54);
       document.getElementById('stone-line').textContent = line;
       document.getElementById('roast').textContent = '“' + roast + '”';
       for (const other of picks) other.setAttribute('aria-pressed', other === pick);
