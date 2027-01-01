@@ -1,14 +1,15 @@
 /* Shared by the privacy and support pages. The home page has its own styles. */
+@font-face { font-family:"Permanent Marker"; src:url(fonts/permanent-marker.woff2) format("woff2"); font-display:swap; }
 :root { --bg:#2B1F4A; --bg2:#3A2A63; --ink:#F7F4FF; --muted:#C9C0E6; --mint:#7BE0B8; }
 * { box-sizing:border-box; }
 body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); line-height:1.6; font-size:17px;
        font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
 header, main, footer { width:100%; max-width:680px; margin:0 auto; padding:0 24px; }
 header { padding-top:24px; }
-header a { display:inline-flex; align-items:center; gap:12px; min-height:48px; color:var(--ink); font-weight:700; text-decoration:none; }
+header a { display:inline-flex; align-items:center; gap:12px; min-height:48px; color:var(--ink); font:400 22px/1 "Permanent Marker", "Marker Felt", cursive; text-decoration:none; }
 header img { width:44px; height:44px; border-radius:50%; display:block; }
 main { padding-top:24px; padding-bottom:32px; overflow-wrap:break-word; }
-h1 { font-size:clamp(34px, 8vw, 48px); line-height:1.08; letter-spacing:-1px; margin:0 0 12px; }
+h1 { font-family:"Permanent Marker", "Marker Felt", cursive; font-weight:400; font-size:clamp(34px, 8vw, 48px); line-height:1.15; margin:0 0 12px; }
 h2 { font-size:24px; line-height:1.25; margin:44px 0 10px; }
 h3 { font-size:18px; line-height:1.35; margin:26px 0 4px; }
 p, ul { margin:0 0 14px; color:var(--muted); }
