@@ -72,7 +72,7 @@ figcaption { font:700 25px/1.2 var(--hand); text-align:center; margin-top:16px; 
 .two img:last-child { margin-top:56px; }
 .three { grid-template-columns:repeat(3, minmax(0, 1fr)); max-width:860px; gap:36px; margin-bottom:32px; }
 /* Two plain sections in a row need only one gap. */
-#widgets { padding-top:0; }
+.next { padding-top:0; }
 @media (min-width:980px) {
   .beside { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 2fr); gap:56px; align-items:center; }
   .beside .three { gap:24px; margin:0; }
@@ -84,16 +84,20 @@ figcaption { font:700 25px/1.2 var(--hand); text-align:center; margin-top:16px; 
 .lock { border-radius:24px; }
 
 .plans { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
-article { background:var(--bg); border-radius:24px; padding:28px; }
+article { display:flex; flex-direction:column; background:var(--bg); border-radius:24px; padding:28px; }
 article.main { background:#DCD0F2; }
 article.main * { color:var(--dark); }
 h3 { font-size:19px; margin:0; }
 .price { font:400 44px/1.2 var(--marker); color:var(--ink); margin:6px 0 16px; }
 .price span { font-size:20px; }
+/* The marker font's $ runs into the numbers, so it gets its own font and some room. */
+.price .cur { font:700 26px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; vertical-align:.5em; margin-right:5px; }
+.for { color:var(--ink); font:700 24px/1.2 var(--hand); margin:-6px 0 18px; }
 article ul { list-style:none; margin:0; padding:0; font-size:16px; line-height:1.45; }
-article li { padding:0 0 10px 28px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%237BE0B8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10l4 4 8-10'/%3E%3C/svg%3E") 0 3px / 17px no-repeat; }
+article li b { display:block; color:var(--ink); }
+article li { color:var(--muted); padding:0 0 12px 28px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%237BE0B8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10l4 4 8-10'/%3E%3C/svg%3E") 0 3px / 17px no-repeat; }
 article.main li { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%235B3FA8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10l4 4 8-10'/%3E%3C/svg%3E"); }
-.foot { font-size:15px; font-weight:600; margin:10px 0 0; }
+.foot { font-size:15px; font-weight:600; margin:auto 0 0; padding-top:10px; }
 .outfits { margin:56px 0 32px; }
 .outfits div { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:clamp(8px, 2vw, 28px); }
 .outfits img { border-radius:50%; }
